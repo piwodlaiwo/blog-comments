@@ -1,2 +1,2 @@
 # blog-comments
-Comments for blog on experimentlog.com
+Comments for blog on <a href="https://experimentlog.com">Experiment Log</a>
